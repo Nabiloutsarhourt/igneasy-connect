@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "igneasy-connect",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "3b252ff4-efef-4830-b9fb-f831f5cde5f0",
+			"database_name": "signeasy-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
